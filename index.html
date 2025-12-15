@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YARIMA | Art & Customs</title>
+    <meta name="description" content="Piezas únicas pintadas a mano. Arte portable desde Isla Margarita.">
+    <link rel="stylesheet" href="styles.css">
+    <!-- Fuentes Elegantes de "Galería" -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,400&family=Montserrat:wght@200;300;400;500&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <!-- Cursor Personalizado (Opcional, toque artístico) -->
+    <div class="custom-cursor"></div>
+
+    <!-- Navegación Minimalista -->
+    <nav class="nav-gallery">
+        <div class="nav-left">
+            <a href="#home" class="brand-name">YARIMA</a>
+        </div>
+        <div class="nav-right">
+            <a href="#collection">Colección</a>
+            <a href="#atelier">El Atelier</a>
+            <button class="cart-trigger" id="cartBtn">
+                Cesta (<span id="cartCount">0</span>)
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Editorial -->
+    <header id="home" class="hero-editorial">
+        <div class="hero-text-container">
+            <h1 class="main-title">
+                <span class="line-1">Arte que</span>
+                <span class="line-2">Caminas</span>
+            </h1>
+            <p class="subtitle">Customización Exclusiva & Piezas Únicas</p>
+            <div class="scroll-indicator">
+                <span>Descubrir</span>
+                <div class="line"></div>
+            </div>
+        </div>
+        <div class="hero-image-container">
+            <!-- Placeholder artístico hasta que Yarima ponga sus fotos -->
+            <div class="abstract-art-bg"></div>
+        </div>
+    </header>
+
+    <!-- Manifiesto -->
+    <section id="atelier" class="manifesto-section">
+        <div class="container">
+            <div class="manifesto-content">
+                <span class="label">MANIFIESTO</span>
+                <h2>"No vendemos ropa, vendemos lienzos en movimiento."</h2>
+                <p>Cada pieza es intervenida a mano en nuestro taller de Isla Margarita. Sin moldes. Sin repeticiones.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- La Colección (Grid tipo Masonry/Galería) -->
+    <section id="collection" class="collection-section">
+        <div class="container">
+            <div class="collection-header">
+                <h3 class="section-label">COLECCIÓN ACTUAL</h3>
+                <div class="filters">
+                    <button class="filter-btn active" data-filter="all">Todo</button>
+                    <button class="filter-btn" data-filter="caperas">Caperas</button>
+                    <button class="filter-btn" data-filter="zapatillas">Sneakers</button>
+                </div>
+            </div>
+
+            <div class="gallery-grid" id="productosGrid">
+                <!-- Se llena con JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Proceso -->
+    <section class="process-section">
+        <div class="marquee-container">
+            <div class="marquee-content">
+                HANDPAINTED • PIEZAS ÚNICAS • ISLA MARGARITA • WORLDWIDE SHIPPING • HANDPAINTED • PIEZAS ÚNICAS •
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer Minimal -->
+    <footer class="footer-gallery">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4>CONTACTO</h4>
+                    <p>Isla de Margarita, Venezuela</p>
+                    <a href="https://wa.me/5491112345678" target="_blank" class="contact-link">WhatsApp Directo</a>
+                </div>
+                <div class="footer-col">
+                    <h4>SOCIAL</h4>
+                    <a href="#" class="social-link">Instagram</a>
+                    <a href="#" class="social-link">TikTok</a>
+                </div>
+                <div class="footer-col brand-col">
+                    <h2>YARIMA</h2>
+                    <p class="copyright">© 2025</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modal Carrito Lateral (Off-canvas) -->
+    <div class="cart-sidebar" id="cartSidebar">
+        <div class="cart-header">
+            <h3>Tu Selección</h3>
+            <button class="close-cart" id="closeCart">Cerrar</button>
+        </div>
+        <div class="cart-items" id="cartItems">
+            <!-- Items -->
+        </div>
+        <div class="cart-footer">
+            <div class="subtotal">
+                <span>Subtotal</span>
+                <span id="cartTotal">$0.00</span>
+            </div>
+            <p class="shipping-note">* El envío se coordina al finalizar</p>
+            <button class="checkout-btn" id="checkoutBtn">TRAMITAR PEDIDO</button>
+        </div>
+    </div>
+    <div class="overlay" id="cartOverlay"></div>
+
+    <!-- Modal de Checkout (Pago Venezuela) -->
+    <div class="modal-checkout" id="checkoutModal">
+        <div class="modal-content-elegant">
+            <button class="close-modal" id="closeCheckout">×</button>
+            <div class="checkout-step-1">
+                <h2>Finalizar Compra</h2>
+                <p class="checkout-intro">Elige tu método de pago preferido para coordinar el envío desde Margarita.</p>
+
+                <div class="payment-options">
+                    <label class="payment-option">
+                        <input type="radio" name="payment" value="pago_movil">
+                        <span class="p-icon">📱</span>
+                        <div class="p-details">
+                            <strong>Pago Móvil</strong>
+                            <span>Bs. al cambio del día</span>
+                        </div>
+                    </label>
+
+                    <label class="payment-option">
+                        <input type="radio" name="payment" value="zelle">
+                        <span class="p-icon">🇺🇸</span>
+                        <div class="p-details">
+                            <strong>Zelle</strong>
+                            <span>Dólares americanos</span>
+                        </div>
+                    </label>
+
+                    <label class="payment-option">
+                        <input type="radio" name="payment" value="binance">
+                        <span class="p-icon">🪙</span>
+                        <div class="p-details">
+                            <strong>Binance / USDT</strong>
+                            <span>Criptomonedas</span>
+                        </div>
+                    </label>
+
+                    <label class="payment-option">
+                        <input type="radio" name="payment" value="paypal">
+                        <span class="p-icon">🅿️</span>
+                        <div class="p-details">
+                            <strong>PayPal</strong>
+                            <span>Internacional (+5%)</span>
+                        </div>
+                    </label>
+
+                    <label class="payment-option">
+                        <input type="radio" name="payment" value="efectivo">
+                        <span class="p-icon">💵</span>
+                        <div class="p-details">
+                            <strong>Efectivo / Divisas</strong>
+                            <span>Solo Margarita (Entrega personal)</span>
+                        </div>
+                    </label>
+                </div>
+
+                <div class="checkout-actions">
+                    <button class="btn-confirm" id="confirmOrderBtn">
+                        Confirmar Pedido vía WhatsApp
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal Producto (Vista Rápida) -->
+    <div class="product-viewer" id="productModal">
+        <div class="viewer-content">
+            <button class="close-viewer" id="closeProduct">×</button>
+            <div class="viewer-grid" id="productModalBody">
+                <!-- JS Inject -->
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
